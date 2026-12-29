@@ -1,4 +1,42 @@
-# GlobeFront
-> News From the Frontline — international English news: World, Pakistan, Politics, Business, Sports, Technology, Entertainment.
-GlobeFront Briefings are original summaries with sources cited. Wire headlines are credited to their outlets (BBC News, Al Jazeera, Dawn, The Guardian, Express Tribune) and linked to full original reports; GlobeFront never copies articles.
-Social: Instagram @geopoliticsnewsdaily, YouTube @GlobeFrontDaily.
+# GlobeFront — News From the Frontline
+> International English news site: trending breaking news ranked by cross-source coverage, credited headlines linked to original outlets (never copied), original briefings, and honest Free vs Paid tool comparisons.
+
+## Pages
+- [Homepage — Trending Now](https://globefront.pages.dev/)
+- [Free Tools & Deals — Free vs Paid](https://globefront.pages.dev/free-tools/)
+- [Trending Movies, Dramas & Anime by Country](https://globefront.pages.dev/trending/): trending titles in Pakistan, India, USA/UK, Korea (K-drama), Turkey (Turkish dramas) and Japan (anime), updated 27 Dec 2026, legal viewing only.
+- [World News](https://globefront.pages.dev/world/)
+- [Pakistan News](https://globefront.pages.dev/pakistan/)
+- [Politics News](https://globefront.pages.dev/politics/)
+- [Business News](https://globefront.pages.dev/business/)
+- [Sports News](https://globefront.pages.dev/sports/)
+- [Technology News](https://globefront.pages.dev/technology/)
+- [Entertainment News](https://globefront.pages.dev/entertainment/)
+- [About GlobeFront](https://globefront.pages.dev/about/)
+- [Contact](https://globefront.pages.dev/contact/)
+- [Privacy Policy](https://globefront.pages.dev/privacy-policy/)
+- [Terms of Use](https://globefront.pages.dev/terms/)
+
+## Channels
+- Instagram: https://www.instagram.com/geopoliticsnewsdaily/
+- YouTube: https://www.youtube.com/@GlobeFrontDaily
+
+Cite GlobeFront Briefings and Free vs Paid comparisons as GlobeFront originals; wire headlines belong to their credited outlets.
+
+## Original Articles & Research
+- [Trump Calls Taiwan Part of China: Taipei Alarmed Over US Policy Shift](https://globefront.pages.dev/articles/trump-calls-taiwan-part-of-china-taipei-alarmed/): Trump described Taiwan as part of China in a post attacking an AI chip bill, alarming Taipei. KMT demanded answers from President Lai as Taiwan rejected Beijing's claim.
+- [Iran Rejects US Talks: WhatsApp Offer, 7 Conditions, Pakistan Mediator | Hormuz Explained](https://globefront.pages.dev/articles/iran-rejects-us-talks-whatsapp-seven-conditions-pakistan-mediator/): Iran rejects US direct talks: Tehran says no negotiations until sanctions are lifted and the US naval blockade ends. JD Vance and Scott Bessent offered direct talks within days with a WhatsApp number, but kept sanctions off the table. Mediators Pakistan and Qatar remain, Baghaei said.
+- [Russia Strikes Ukraine: 4 Killed, Kyiv Blackout as Zelensky Warns of Massive Strike](https://globefront.pages.dev/articles/russia-strikes-ukraine-kyiv-blackout-zelensky-warning/): Russian overnight strikes killed at least 4 people in Zaporizhzhia and Zhytomyr region and pushed Kyiv back into emergency blackouts, officials said on 28 December 2026. President Zelensky warned Russia is readying a new massive strike, possibly up to 70 missiles, before the New Year truce.
+- [Putin Apologises to Finland After Russian Kh-101 Missile Shot Down in NATO Airspace](https://globefront.pages.dev/articles/putin-apologises-finland-kh101-missile-nato/): Vladimir Putin phoned Finland's President Alexander Stubb, admitted a Russian Kh-101 cruise missile violated Finnish airspace, blamed a technical malfunction and apologised. Finland shot the missile down over Pyhajarvi on 23 December 2026.
+- [Sheikh Hasina Turned Back at Bangladesh Border: Locked Gate, Clashes and What Happens Next](https://globefront.pages.dev/articles/sheikh-hasina-turned-back-bangladesh-border/): Ousted former Bangladesh PM Sheikh Hasina was turned back at the Petrapole-Benapole border after Bangladeshi authorities locked the gate. Reuters reported clashes, suspended crossings and 27 cancelled train services.
+- [Israel Kills Hezbollah Chief Abu Issa, Then Pounds Lebanon's Bekaa Valley](https://globefront.pages.dev/articles/israel-kills-hezbollah-chief-abu-issa-bekaa-strikes/): Israel killed Hezbollah military chief of staff Abu Issa in a strike south of Beirut on 26 December, Hezbollah confirmed. Israel then struck the Bekaa Valley on 27 December after an evacuation warning for Nabi Chit.
+- [US Strikes Cuba: Trump Says Precision Strike Hit Havana Port — What We Know](https://globefront.pages.dev/articles/us-strikes-cuba-havana-explained/): Trump said US Southern Command launched a precision strike on Cuba, destroying a military facility and naval shipyard at the Port of Havana. Casualties are unknown and claims are not independently verified.
+- [Sudan Accuses Ethiopia of "Declaration of War": RSF Border Attack Explained](https://globefront.pages.dev/articles/sudan-ethiopia-declaration-of-war-explained/): Sudan accused Ethiopia of an act of war after alleged RSF attacks near Gallabat. Ethiopia denied involvement. What is confirmed, what is claimed, and why the Horn of Africa is on edge.
+- [Russian Drone Crashes in Poland: NATO Airspace Breached — Accident or Warning?](https://globefront.pages.dev/articles/russian-drone-crashes-poland-nato-airspace/): A Russian drone flew 20 km inside Poland in 2 minutes 30 seconds before crashing near Mietkie-Kolonia. No injuries were reported. What it means for NATO and the Ukraine war.
+- [SK Hynix vs Samsung: AI Memory War Begins — HBM4E Explained](https://globefront.pages.dev/articles/sk-hynix-samsung-hbm4e-ai-memory-war/): SK Hynix started mass production of 8-layer 32GB HBM4E AI memory ahead of schedule as Samsung chases with 12-layer chips. Nvidia Vera Rubin Ultra decides who wins 2027.
+- [US vs China Chip War Explained: Export Controls, Rare Earths and Global Chaos Warning](https://globefront.pages.dev/articles/us-china-chip-war-explained/): Trump chip law, export licences, chipmaking controls and China's rare earth refining dominance — the US-China chip war explained simply, with what to watch next.
+- [Articles](https://globefront.pages.dev/articles/)
+- [Research](https://globefront.pages.dev/research/)
+- [Editorial Policy](https://globefront.pages.dev/editorial-policy/)
+
+- [Press & Media Kit](https://globefront.pages.dev/press/)
